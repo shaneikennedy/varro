@@ -5,6 +5,10 @@ Marcus Terentius Varro was a Roman polymath, scholar, and writer, often consider
 ## What
 Varro is a text-based search engine inspired by Apache Lucene, attempting to offer a familiar API and general concepts, but with no attempt to be a drop in replacement for Lucene.
 
+## Examples
+- [git-varro](https://github.com/shaneikennedy/git-varro) the missing search command for your git history
+- [varro-epub-reader](https://github.com/shaneikennedy/varro-epub-reader) full text and semantic search in your epubs
+
 ## Getting started
 #### lib
 This is where the rust library code lives, it's the actual implementation of Varro.
